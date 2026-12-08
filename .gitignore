@@ -46,3 +46,4 @@ Temporary Items
 *.icloud
 .env
 technical/evaluations/data/
+juliaup.sh
