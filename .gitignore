@@ -47,3 +47,5 @@ Temporary Items
 .env
 technical/evaluations/data/
 juliaup.sh
+technical/cybersecurity/logs/
+technical/embodied-ai/chapter2_rl/
